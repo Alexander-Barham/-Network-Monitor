@@ -1,0 +1,15 @@
+{
+  "targets": [
+    {
+      "name": "Example HTTPS service",
+      "ip": "192.0.2.10",
+      "port": 443,
+      "max_latency_ms": 100
+    }
+  ],
+  "subnet": "192.0.2.0/24",
+  "known_macs": [],
+  "check_interval_sec": 30,
+  "fail_threshold": 3,
+  "webhook_url": ""
+}

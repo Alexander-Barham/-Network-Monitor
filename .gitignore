@@ -1,0 +1,18 @@
+# Local configuration and monitoring data
+config.json
+monitor.db
+monitor.db-shm
+monitor.db-wal
+network_monitor.log
+
+# Python environments and generated files
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+
+# Editor and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
